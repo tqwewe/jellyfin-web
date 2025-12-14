@@ -105,6 +105,8 @@
 - [johnnyg](https://github.com/johnnyg)
 - [lmaotrigine](https://github.com/lmaotrigine)
 - [bjorntp](https://github.com/bjorntp)
+- [austinhardaway](https://github.com/austinhardaway)
+- [klaki892](https://github.com/klaki892)
 
 ## Emby Contributors
 
